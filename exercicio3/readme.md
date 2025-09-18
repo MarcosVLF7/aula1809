@@ -1,0 +1,1 @@
+crie na página index.html a estrutura de um formulario para cadastrar nome , cep, o cep irá no site dos correios pegar as demais informações do endereço, coloque a logíca dentro do arquivo script.js. adicione bootstrap no formulario, e o campo email

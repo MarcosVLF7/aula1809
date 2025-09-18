@@ -1,0 +1,1 @@
+Crie um programa que solicite ao usuario a idade e verifique se ele é menor de 16 anos, se for não pode votar, se a idade estiver entre 16 e 18 o voto é facultativo, se for maior que 18 e menor que 65 inclusive, voto obrigatorio, acima de 65 é facultativo.
